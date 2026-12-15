@@ -43,6 +43,7 @@ RUN { \
 
 # Set recommended TYPO3 PHP.ini settings
 RUN { \
+		echo 'memory_limit = 512M'; \
 		echo 'always_populate_raw_post_data = -1'; \
 		echo 'max_execution_time = 240'; \
 		echo 'max_input_vars = 1500'; \
